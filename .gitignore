@@ -1,0 +1,2 @@
+# Exclude PowerPoint-extracted slide images
+images/slide*.png
